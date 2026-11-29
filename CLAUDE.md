@@ -14,6 +14,15 @@ with `r'''` strings, and `grep -c $'\b' index.html` must be 0.
 The repo is meant to be public, like the girls' one: teams and ratings only,
 no personal information about children or families.
 
+## Score updates go live without asking
+
+The owner's standing instruction (29 November): when asked to update scores,
+read the tournament site, update the event file, rebuild, check the page in a
+browser, then push, open a pull request and **merge it without asking**. The
+site is GitHub Pages from `main`, so it is not updated until the merge. This
+covers score and schedule updates only; anything else (ratings refreshes, new
+tournaments, generator changes, these notes) still waits for the owner's yes.
+
 ## Layout
 
 | Path | What it is |

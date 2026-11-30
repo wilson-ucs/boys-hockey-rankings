@@ -133,3 +133,16 @@ Its rinks are printed only as `North` and `South`, and the file keeps that.
 The Silver Stick round robin is win 2, tie 1, loss 0 with no overtime, so the
 file sets `rules.tiesStand` (see the girls' CLAUDE.md). Geneva Cyclones "12U
 A" is read as MHR's 12U A1, not the A2; the team's `note` says so.
+
+**silverstick.org's schedule may never show a score.** At Geneva, Friday's and
+Saturday's appeared on the schedule and division pages, but Sunday's never did.
+Each game page (`/Tournaments/<t>/Games/<id>/`) has a Box Score panel that is
+an iframe of GameSheet (`gamesheetstats.com/seasons/<s>/games/<g>`), and that
+holds the final. GameSheet sits behind Cloudflare, which refuses a plain fetch
+(403 challenge), and the session's safety check refuses a headless browser
+there. So when the schedule shows no score for a game that has been played, get
+the GameSheet link from the game page's iframe and ask the owner for a
+screenshot of the box score (they sent phone screenshots on 29 November).
+GameSheet prints `VISITOR` then `HOME`, matching the file's away and home.
+silverstick.org is on the boys-hockey-rankings environment's allowed hosts.
+gamesheetstats.com is on that list too, but adding it did not help.

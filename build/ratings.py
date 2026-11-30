@@ -72,6 +72,16 @@ TWELVE_U = {
         ('West Dundee Leafs 12U A1 (IL)', '8-7-1', 81.46),
         ('Geneva Cyclones 12U A1 (IL)', '3-14-2', 80.18),
     ],
+    '2026-11-25': [
+        ('Allegheny Badgers (#2) 11U A (PA)', '14-5-3', 83.18),
+        ('Omaha Jr Mavericks (Red) 12U A (NE)', '2-8-0', 78.87),
+        ('Chicago Stallions 12U A2 (IL)', '9-5-0', 77.95),
+        ('San Francisco Sabercats 12U BB (CA)', '5-7-0', 74.56),
+        ('Naperville Sabres 12U A2 (IL)', '8-7-1', 79.86),
+        ('Twin Bridges Lightning (#1) 12U A3 (IL)', '3-3-0', 79.28),
+        ('West Dundee Leafs 12U A1 (IL)', '8-7-1', 81.98),
+        ('Geneva Cyclones 12U A1 (IL)', '4-15-2', 80.78),
+    ],
 }
 
 

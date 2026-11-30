@@ -622,6 +622,15 @@
    "away": "Chicago Jets (CSDHL) 11U AA (IL)",
    "homeScore": 3,
    "awayScore": 5
+  },
+  {
+   "event": "geneva-silver-stick",
+   "date": "2026-11-29",
+   "start": "2026-11-29T09:00:00-06:00",
+   "home": "West Dundee Leafs 12U A1 (IL)",
+   "away": "Geneva Cyclones 12U A1 (IL)",
+   "homeScore": 4,
+   "awayScore": 3
   }
  ],
  "stormName": "Chicago Jets",
